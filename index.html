@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal webpage of a CSI205TC student at XJTLU Entrepreneur College (Taicang).">
+  <title>Your Name - Personal Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">YN</a>
+    <nav class="site-nav">
+      <a href="#about">About</a>
+      <a href="#modules">Modules</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch colour theme">
+      <span class="theme-icon">◐</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">XJTLU Entrepreneur College (Taicang)</p>
+      <h1>Your Name</h1>
+      <p class="lede">
+        Third-year student in Networking and Distributed Computing. This page is
+        deployed with GitHub Pages for the CSI205TC coursework.
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="#modules">See modules</a>
+        <a class="button ghost" href="mailto:you@example.com">Email me</a>
+      </div>
+    </section>
+
+    <section id="about" class="section" data-reveal>
+      <h2>About</h2>
+      <p>
+        I study how data moves between machines: sockets, transport protocols,
+        and the distributed systems built on top of them. Outside coursework I
+        write small Python tools and keep a record of the packet captures I take
+        in the networking labs.
+      </p>
+    </section>
+
+    <section id="modules" class="section" data-reveal>
+      <h2>Modules</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>CSI205TC</h3>
+          <p>Networking and Distributed Computing</p>
+        </article>
+        <article class="card">
+          <h3>CSI210</h3>
+          <p>Distributed Systems</p>
+        </article>
+        <article class="card">
+          <h3>CSI216</h3>
+          <p>Web Technologies</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="section" data-reveal>
+      <h2>Selected work</h2>
+      <ul class="work-list">
+        <li>
+          <span class="work-title">Video streaming over TCP and UDP</span>
+          <span class="work-meta">Python sockets, JPEG framing, Wireshark</span>
+        </li>
+        <li>
+          <span class="work-title">GitHub Pages deployment</span>
+          <span class="work-meta">HTML, CSS, JavaScript, DNS and TLS analysis</span>
+        </li>
+        <li>
+          <span class="work-title">Word counting with Hadoop and Spark</span>
+          <span class="work-meta">MapReduce, HDFS, PySpark</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section" data-reveal>
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:you@example.com">you@example.com</a><br>
+        GitHub: <a href="https://github.com/" target="_blank" rel="noopener">github.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Your Name. Built for CSI205TC.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
